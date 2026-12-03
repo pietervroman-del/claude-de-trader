@@ -1751,21 +1751,34 @@
         "kern 50% + trend 30 weken": 3590.0,
         "kern 50% + trend 50 dagen": 3590.0
       }
+    },
+    {
+      "id": "r202612031101",
+      "time": "2026-12-03T11:01:21Z",
+      "value": 3887.42,
+      "benchmark": 3044.44,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 134: Dagslot 02/12 was 1.645, onder het 50-dagengemiddelde 2.067, dus doel 0% ETH; we staan al op 0% en doen niets. ETH noteert nu 1.521, ver onder de gemiddelden; het doel slaat pas om als een dagsluiting (00:00 UTC) boven het 50-dagengemiddelde (~2.05) komt, wat nu ver weg is.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3509.79,
+        "kern 50% + trend 50 dagen": 3509.79
+      }
     }
   ],
   "plan": null,
   "schaduwen": {
     "kern 50% + trend 30 weken": {
       "start": "2026-11-14T08:22:46Z",
-      "eth": 1.0270954138112809,
-      "cash": 1947.2240000000002,
-      "trades": 0
+      "eth": 1.1525586614434618,
+      "cash": 1755.3445904059042,
+      "trades": 1
     },
     "kern 50% + trend 50 dagen": {
       "start": "2026-11-14T08:22:46Z",
-      "eth": 1.0270954138112809,
-      "cash": 1947.2240000000002,
-      "trades": 0
+      "eth": 1.1525586614434618,
+      "cash": 1755.3445904059042,
+      "trades": 1
     }
   }
 }
