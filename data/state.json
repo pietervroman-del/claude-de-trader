@@ -1985,6 +1985,19 @@
         "kern 50% + trend 30 weken": 3359.15,
         "kern 50% + trend 50 dagen": 3359.15
       }
+    },
+    {
+      "id": "r202612061101",
+      "time": "2026-12-06T11:01:16Z",
+      "value": 3887.42,
+      "benchmark": 2826.76,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 152: Dagslot 05/12 was 1.328, onder het 50-dagengemiddelde 2.009, dus doel 0% ETH; we staan al op 0%, niets te doen. ETH nu ca. 1.411 (RSI 21); het doel slaat pas om bij een dagslot boven ca. 2.009, ver weg. Geen plan actief.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3384.35,
+        "kern 50% + trend 50 dagen": 3384.35
+      }
     }
   ],
   "plan": null,
