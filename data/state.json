@@ -2154,6 +2154,19 @@
         "kern 50% + trend 30 weken": 3430.14,
         "kern 50% + trend 50 dagen": 3430.14
       }
+    },
+    {
+      "id": "r202612081401",
+      "time": "2026-12-08T14:01:22Z",
+      "value": 3887.42,
+      "benchmark": 2892.4,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 165: Dagslot 07/12 was 1.442, onder het 50-dagengemiddelde 1.970, dus doel 0% ETH; we staan al op 0%, niets doen. Het doel slaat pas om naar 100% ETH als een dagsluiting (00:00 UTC) boven het 50-dagengemiddelde (nu ~1.970 en dalend) komt; ETH staat nu op 1.446.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3422.17,
+        "kern 50% + trend 50 dagen": 3422.17
+      }
     }
   ],
   "plan": null,
