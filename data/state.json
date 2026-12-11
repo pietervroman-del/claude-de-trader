@@ -2362,6 +2362,19 @@
         "kern 50% + trend 30 weken": 3432.89,
         "kern 50% + trend 50 dagen": 3432.89
       }
+    },
+    {
+      "id": "r202612110631",
+      "time": "2026-12-11T06:31:04Z",
+      "value": 3887.42,
+      "benchmark": 2885.94,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 181: Dagslot 10/12 was 1.448, onder het 50-dagengemiddelde 1.911, dus doel 0% ETH; we staan al op 0% en doen niets. Het doel slaat pas om bij een dagslot boven ~1.911 (nu 1.441), dus ver weg. Portefeuille 2,694 ETH, boven de 2 ETH benchmark en de schaduwen (2,369 ETH).",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3418.45,
+        "kern 50% + trend 50 dagen": 3418.45
+      }
     }
   ],
   "plan": null,
