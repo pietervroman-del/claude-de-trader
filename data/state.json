@@ -2726,6 +2726,19 @@
         "kern 50% + trend 30 weken": 3351.1,
         "kern 50% + trend 50 dagen": 3351.1
       }
+    },
+    {
+      "id": "r202612152201",
+      "time": "2026-12-15T22:01:16Z",
+      "value": 3887.42,
+      "benchmark": 2787.08,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 209: Dagslot 14/12 was 1.384, onder het 50-dagengemiddelde 1.837, dus doel 0% ETH; we staan al op 0%, niets doen. Het doel slaat pas om als een dagsluiting (00:00 UTC) boven ca. 1.837 USDC komt, ver boven de huidige 1.394.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3361.48,
+        "kern 50% + trend 50 dagen": 3361.48
+      }
     }
   ],
   "plan": null,
