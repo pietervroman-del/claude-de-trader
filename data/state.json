@@ -3558,6 +3558,19 @@
         "kern 50% + trend 30 weken": 3567.93,
         "kern 50% + trend 50 dagen": 3567.93
       }
+    },
+    {
+      "id": "r202612261401",
+      "time": "2026-12-26T14:01:33Z",
+      "value": 3887.42,
+      "benchmark": 3156.74,
+      "cash": 3887.42,
+      "positions": {},
+      "note": "Ronde 273: Dagslot 25/12 was 1.588, onder het 50-dagengemiddelde 1.663, dus doel 0% ETH; we staan al op 0% en doen niets. Het doel slaat bij een dagsluiting (00:00 UTC) pas om naar 100% ETH als het slot boven circa 1.660 komt; de koers staat nu op 1.578, dus eronder. Geen plan open.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3574.51,
+        "kern 50% + trend 50 dagen": 3574.51
+      }
     }
   ],
   "plan": null,
