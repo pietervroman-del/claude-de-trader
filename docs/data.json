@@ -1,14 +1,14 @@
 {
  "start_eur": 4050.12,
  "started": "2026-11-10T17:53:26Z",
- "updated": "2026-12-25T22:01:37Z",
+ "updated": "2026-12-26T02:01:28Z",
  "fee": 0.004,
  "quote": "USDC",
  "start_qty": 2.0,
- "value_in_coin": 2.44897,
+ "value_in_coin": 2.445673,
  "cash": 3887.42,
  "value": 3887.42,
- "benchmark": 3174.74,
+ "benchmark": 3179.02,
  "benchmark_coin": "ETH",
  "tradable": [
   "ETH"
@@ -17,48 +17,48 @@
  "market": [
   {
    "coin": "BTC",
-   "price": 49828.4,
-   "ch24": 1.31
+   "price": 49991.5,
+   "ch24": 0.25
   },
   {
    "coin": "ETH",
-   "price": 1586.23,
-   "ch24": 1.76
+   "price": 1590.11,
+   "ch24": 0.11
   },
   {
    "coin": "SOL",
-   "price": 61.25,
-   "ch24": 0.1
+   "price": 61.29,
+   "ch24": -0.07
   },
   {
    "coin": "XRP",
-   "price": 0.81782,
-   "ch24": 0.91
+   "price": 0.81759,
+   "ch24": -0.11
   },
   {
    "coin": "ADA",
-   "price": 0.12962,
-   "ch24": -1.05
+   "price": 0.130643,
+   "ch24": 0.04
   },
   {
    "coin": "DOGE",
-   "price": 0.0501334,
-   "ch24": -0.08
+   "price": 0.0501671,
+   "ch24": -0.13
   },
   {
    "coin": "LINK",
-   "price": 7.90648,
-   "ch24": -0.2
+   "price": 7.94447,
+   "ch24": -0.07
   },
   {
    "coin": "AVAX",
-   "price": 5.905,
-   "ch24": -1.07
+   "price": 5.917,
+   "ch24": -0.25
   },
   {
    "coin": "DOT",
-   "price": 0.558,
-   "ch24": -0.18
+   "price": 0.5599,
+   "ch24": -0.2
   }
  ],
  "trades": [
@@ -3571,6 +3571,19 @@
     "kern 50% + trend 30 weken": 3584.88,
     "kern 50% + trend 50 dagen": 3584.88
    }
+  },
+  {
+   "id": "r202612260201",
+   "time": "2026-12-26T02:01:28Z",
+   "value": 3887.42,
+   "benchmark": 3179.02,
+   "cash": 3887.42,
+   "positions": {},
+   "note": "Ronde 270: Dagslot 25/12 was 1.588, onder het 50-dagengemiddelde 1.663, dus doel 0% ETH; we staan al op 0% en doen niets. Het doel slaat bij een dagslot (00:00 UTC) boven circa 1.663 om naar 100% ETH; de koers staat nu op 1.590. Geen plan actief.",
+   "schaduw": {
+    "kern 50% + trend 30 weken": 3587.35,
+    "kern 50% + trend 50 dagen": 3587.35
+   }
   }
  ],
  "plan": null,
@@ -3595,27 +3608,19 @@
  },
  "strategie": {
   "regel": "kern 0% + trend 50 dagen",
-  "sma": 1675.63,
-  "slot": 1560.0,
+  "sma": 1662.69,
+  "slot": 1587.9,
   "boven": false,
   "doel_eth": 0.0,
   "nu_eth": 0.0,
   "criterium": "Op 14 mei 2027 is de portefeuille meer dan 2 ETH waard én meer dan beide schaduwportefeuilles (kern 50% + 30 weken, en kern 50% + 50 dagen)."
  },
  "schaduwen": {
-  "kern 50% + trend 30 weken": 3584.88,
-  "kern 50% + trend 50 dagen": 3584.88
+  "kern 50% + trend 30 weken": 3587.35,
+  "kern 50% + trend 50 dagen": 3587.35
  },
  "grafiek": {
   "dagen": [
-   [
-    1766620800,
-    2945.42,
-    2968.66,
-    2890.0,
-    2902.89,
-    3078.01
-   ],
    [
     1766707200,
     2902.88,
@@ -6527,15 +6532,19 @@
     1519.98,
     1560.0,
     1675.63
+   ],
+   [
+    1798156800,
+    1560.41,
+    1625.42,
+    1554.62,
+    1587.9,
+    1662.69
    ]
   ],
   "sma_dagen": 50,
   "sma_weken": 30,
   "week_sma": [
-   [
-    1766620800,
-    3568.29
-   ],
    [
     1767225600,
     3580.25
