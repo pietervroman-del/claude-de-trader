@@ -4075,6 +4075,21 @@
         "kern 50% + trend 30 weken": 3616.35,
         "kern 50% + trend 50 dagen": 3641.21
       }
+    },
+    {
+      "id": "r202701012201",
+      "time": "2027-01-01T22:01:18Z",
+      "value": 3827.78,
+      "benchmark": 3135.38,
+      "cash": 0.42,
+      "positions": {
+        "ETH": 3827.36
+      },
+      "note": "Ronde 311: Dagslot 31/12 was 1.598, boven het 50-dagengemiddelde 1.595, dus doel 100% ETH; we staan al op 100%, dus niets doen. Het doel slaat bij de volgende dagsluiting (00:00 UTC) om naar 0% ETH als de dagcandle onder ongeveer 1.595 sluit; ETH staat nu op 1.569. Geen plan open.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3562.2,
+        "kern 50% + trend 50 dagen": 3535.27
+      }
     }
   ],
   "plan": null,
