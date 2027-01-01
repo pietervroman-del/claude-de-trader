@@ -2,8 +2,10 @@
   "start_value": 4050.12,
   "quote": "USDC",
   "started": "2026-11-10T17:53:26Z",
-  "cash": 3887.4212051871373,
-  "holdings": {},
+  "cash": 0.42120518713727506,
+  "holdings": {
+    "ETH": 2.4414012297020338
+  },
   "benchmark": {
     "coin": "ETH",
     "qty": 2.0,
@@ -53,6 +55,17 @@
       "eur": 1940.2,
       "fee": 7.76,
       "reason": "Dagslot 13/11 1.927 onder 50-daggemiddelde 2.414: doel 0% ETH"
+    },
+    {
+      "id": "t20270101020118ETH",
+      "time": "2027-01-01T02:01:18Z",
+      "side": "buy",
+      "coin": "ETH",
+      "qty": 2.4414012297020338,
+      "price": 1585.75,
+      "eur": 3887.0,
+      "fee": 15.55,
+      "reason": "Dagslot 31/12 1.598 boven 50-dagengemiddelde 1.595: doel 100% ETH"
     }
   ],
   "rounds": [
@@ -3987,6 +4000,21 @@
         "kern 50% + trend 30 weken": 3593.93,
         "kern 50% + trend 50 dagen": 3593.93
       }
+    },
+    {
+      "id": "r202701010201",
+      "time": "2027-01-01T02:01:20Z",
+      "value": 3870.68,
+      "benchmark": 3170.52,
+      "cash": 0.42,
+      "positions": {
+        "ETH": 3870.26
+      },
+      "note": "Ronde 306: Dagslot 31/12 was 1.598, boven het 50-dagengemiddelde 1.595, dus doel 100% ETH; we kochten in één keer ETH voor 3.887 USDC aan 1.585,75. Sluit een dagcandle (00:00 UTC) onder ca. 1.595, dan slaat het doel om naar 0% ETH en verkopen we alles. Geen plan open.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3582.45,
+        "kern 50% + trend 50 dagen": 3574.89
+      }
     }
   ],
   "plan": null,
@@ -3999,9 +4027,9 @@
     },
     "kern 50% + trend 50 dagen": {
       "start": "2026-11-14T08:22:46Z",
-      "eth": 1.1525586614434618,
-      "cash": 1755.3445904059042,
-      "trades": 1
+      "eth": 2.2550799996394453,
+      "cash": 0.0,
+      "trades": 2
     }
   }
 }
