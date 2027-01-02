@@ -4151,6 +4151,19 @@
         "kern 50% + trend 30 weken": 3510.07,
         "kern 50% + trend 50 dagen": 3454.82
       }
+    },
+    {
+      "id": "r202701021701",
+      "time": "2027-01-02T17:01:39Z",
+      "value": 3764.01,
+      "benchmark": 2984.16,
+      "cash": 3764.01,
+      "positions": {},
+      "note": "Ronde 316: Dagslot 01/01 was 1.549, onder het 50-dagengemiddelde 1.586, dus doel 0% ETH; we staan al volledig in USDC, niets te doen. Het doel slaat bij de volgende dagsluiting (00:00 UTC) pas om naar 100% ETH als de slotkoers boven ongeveer 1.586 komt (nu 1.493). Geen plan open.",
+      "schaduw": {
+        "kern 50% + trend 30 weken": 3475.05,
+        "kern 50% + trend 50 dagen": 3420.56
+      }
     }
   ],
   "plan": null,
